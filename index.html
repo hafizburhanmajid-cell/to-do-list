@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./src/output.css">
+</head>
+<body class="min-h-screen flex justify-center items-center bg-gray-300">
+    <div class="bg-white rounded-2xl shadow-lg p-8 w-full max-w-lg">
+        <h1 class="text-3xl font-bold text-gray-800 text-center mb-6">To-Do List</h1>
+        <div class="flex gap-2 mb-6">
+             <input class="flex-1 border border-gray-300 rounded-lg px-4 py-3" type="text" id="text" placeholder="Enter a task">
+             <button id="addBtn" class="bg-blue-500 text-white px-5 py-3 rounded-lg font-semibold cursor-pointer">Add</button>
+        </div>
+        <h2 class="text-xl font-bold text-gray-800 mb-3">My Tasks</h2>
+        <div id="taskList">
+            <div class="flex items-center justify-between border-b border-gray-200 py-3">
+                <div class="flex items-center gap-3">
+                    <input type="checkbox" class="task-checkbox">
+                    <label>Learn Javascript</label>
+                </div>
+                <button class="delete-btn text-red-500 font-semibold hover:text-red-700 cursor-pointer">Delete</button>
+            </div>
+    
+             <div class="flex items-center justify-between border-b border-gray-200 py-3">
+                <div class="flex items-center gap-3">
+                    <input type="checkbox" class="task-checkbox">
+                    <label>Practice DOM</label>
+                </div>
+                <button class="delete-btn text-red-500 font-semibold hover:text-red-700 cursor-pointer">Delete</button>
+             </div>
+
+             <div class="flex items-center justify-between border-b border-gray-200 py-3">
+                <div class="flex items-center gap-3">
+                     <input type="checkbox" class="task-checkbox">
+                     <label>Build Projects</label>
+                </div>
+               <button class="delete-btn text-red-500 font-semibold hover:text-red-700 cursor-pointer">Delete</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
